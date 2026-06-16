@@ -1,1 +1,3 @@
+The **Center for Smart Convergent Manufacturing Systems (CSCMS)** at Rensselaer Polytechnic Institute envisions a future where manufacturing systems are not just automated, but truly intelligent. Where machines think, adapt, and evolve; in partnership with and learning from human operators. Where the convergence of advanced processing, robotics, and AI sparks breakthroughs that reshape industries.
 
+As a **New York State-designated Center for Advanced Technology (CAT)**, CSCMS aims to lead this transformation — empowering innovators, accelerating next-gen technologies, and driving a revolutionary new era of manufacturing across New York and beyond.
